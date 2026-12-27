@@ -1,7 +1,7 @@
 <?php
 
 namespace markpthomas\main;
-use PHPMailer;
+use PHPMailer\PHPMailer\PHPMailer;
 
 /**
  * Class Mail

@@ -172,8 +172,8 @@ class StringHelper {
     public static function cleanHTMLText($text){
         // $str="Ã«en twÃ©Ã© drÃ¯eviÃªr vijf zes Ã§   nnneeeeeeggeeeeennn";
         // $string2 = html_entity_decode($str);
-        // echo utf8_decode($string2);
-        return utf8_decode($text);
+        // echo mb_convert_encoding($string2, 'ISO-8859-1', 'UTF-8');
+        return mb_convert_encoding($text, 'ISO-8859-1', 'UTF-8');
     }
 
 

@@ -1045,7 +1045,7 @@ class ReportHtmlParser {
         Lib\MyLogger::log('<b>Header Type: </b>' . $headerType . '<br />');
 
         $headerContent = trim($headerContent);
-        $headerContent = utf8_encode($headerContent);
+        $headerContent = mb_convert_encoding($headerContent, 'UTF-8', 'ISO-8859-1');
         $this->updateArray($this->headerValues, $headerContent);
         Lib\MyLogger::log('<b>Header: </b>' . $headerContent . '<br />');
     }
@@ -1068,7 +1068,7 @@ class ReportHtmlParser {
      */
     private function updateImageCaptions($caption){
         $caption = trim($caption);
-        $caption = utf8_encode($caption);
+        $caption = mb_convert_encoding($caption, 'UTF-8', 'ISO-8859-1');
         $this->updateArray($this->imageCaptions, $caption);
         Lib\MyLogger::log('<b>Image Caption: </b>' . $caption . '<br />');
         $this->resetImageAndVideoCaptions();
@@ -1089,7 +1089,7 @@ class ReportHtmlParser {
      */
     private function updateVideoCaptions($caption){
         $caption = trim($caption);
-        $caption = utf8_encode($caption);
+        $caption = mb_convert_encoding($caption, 'UTF-8', 'ISO-8859-1');
         $this->updateArray($this->videoCaptions, $caption);
         Lib\MyLogger::log('<b>Video Caption: </b>' . $caption . '<br >');
         $this->resetImageAndVideoCaptions();
@@ -1111,7 +1111,7 @@ class ReportHtmlParser {
         $tempCurrentContent = Lib\StringHelper::trimTextBodies($this->currentContent);
         if ($tempCurrentContent !== ''){
             $tempCurrentContent = trim($tempCurrentContent);
-            $tempCurrentContent = utf8_encode($tempCurrentContent);
+            $tempCurrentContent = mb_convert_encoding($tempCurrentContent, 'UTF-8', 'ISO-8859-1');
             $this->updateArray($this->textBodies, $tempCurrentContent);
             Lib\MyLogger::log('<b>Text: </b>' . $tempCurrentContent . '<br />');
         }
@@ -1125,7 +1125,7 @@ class ReportHtmlParser {
      */
     private function updatePhotoAlbums($url, $title){
         $title = trim($title);
-        $title = utf8_encode($title);
+        $title = mb_convert_encoding($title, 'UTF-8', 'ISO-8859-1');
         Lib\MyLogger::log('<b>Album: </b>' . $title . ': ' . $url . '<br />');
         array_push($this->photoAlbums, [$url, $title]);
     }
@@ -1137,7 +1137,7 @@ class ReportHtmlParser {
      */
     private function updateLinks($url, $title){
         $title = trim($title);
-        $title = utf8_encode($title);
+        $title = mb_convert_encoding($title, 'UTF-8', 'ISO-8859-1');
         Lib\MyLogger::log('<b>Link: </b>' . $title . ': ' . $url . '<br />');
         array_push($this->links, [$url, $title]);
     }
@@ -1149,7 +1149,7 @@ class ReportHtmlParser {
      */
     private function updateLinksInternal($url, $title){
         $title = trim($title);
-        $title = utf8_encode($title);
+        $title = mb_convert_encoding($title, 'UTF-8', 'ISO-8859-1');
         Lib\MyLogger::log('<b>Link (Internal): </b>' . $title . ': ' . $url . '<br />');
         array_push($this->linksInternal, [$url, $title]);
     }

@@ -1,7 +1,7 @@
 <?php
 
 namespace markpthomas\gis;
-use PHPMailer;
+use PHPMailer\PHPMailer\PHPMailer;
 
 /**
  * Class Mail

@@ -53,3 +53,7 @@ placeholder.jpg
 sitemap.xml
 composer.lock
 composer.phar
+# Local environment configs (use config.example.php / config.production.example.php templates)
+config.development.php
+config.production.php
+.env
