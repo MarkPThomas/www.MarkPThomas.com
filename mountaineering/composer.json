@@ -1,23 +1,24 @@
 {
-    "name": "mark",
+    "name": "markpthomas/mountaineering",
     "description" : "Personal website, which includes various custom CMS systems for mountaineering.",
     "version": "1.0.0",
     "license": "MIT",
     "keywords": ["login", "auth", "user", "authentication", "mvc", "membership", "mountaineering"],
     "require": {
-        "php": ">=5.5.0",
-        "phpmailer/phpmailer": "^5.2",
-        "pusher/pusher-php-server": "^3.0",
-        "gregwar/captcha": "~1.1",
-        "phpunit/phpunit": "4.8.*|5.7.*"
+        "php": "^8.2",
+        "phpmailer/phpmailer": "^7.4",
+        "pusher/pusher-php-server": "^7.2",
+        "gregwar/captcha": "^1.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
     },
     "autoload": {
         "psr-4": {
             "markpthomas\\mountaineering\\": ["application/core/", "application/model/"],
             "markpthomas\\library\\": "application/core/lib/",
             "markpthomas\\crawler\\": "application/core/crawler/",
-            "markpthomas\\mountaineering\\dbObjects\\": "application/core/dbObjects/",
-            "Gregwar\\Captcha\\": "vendor/gregwar/captcha/src/Gregwar/Captcha"}
+            "markpthomas\\mountaineering\\dbObjects\\": "application/core/dbObjects/"}
     },
     "homepage" : "http://www.markpthomas.com/mountaineering",
     "authors": [
@@ -27,15 +28,6 @@
             "homepage" : "http://www.markpthomas.com",
             "role": "Developer"
         }
-    ],
-    "Support" :
-        {
-            "email": "support email",
-            "issues": "URL to issue tracker",
-            "forum": "URL to forum",
-            "wiki": "URL to wiki",
-            "source": "URL to browse or download the sources",
-            "docs": "URL to the documentation"
-        }
+    ]
 
 }

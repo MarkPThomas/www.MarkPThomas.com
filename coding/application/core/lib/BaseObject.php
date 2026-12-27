@@ -12,7 +12,7 @@ namespace markpthomas\library;
  * Class Object
  * @package markpthomas\library
  */
-class Object implements IObject{
+class BaseObject implements IObject{
     /**
      * Auto loads properties from the data into a new object.
      * @param \stdClass $data
@@ -21,7 +21,7 @@ class Object implements IObject{
      * @return Object
      */
     public static function factoryStdClass(\stdClass $data, $strict = true){
-        $object = new Object();
+        $object = new BaseObject();
         $object->loadStdClass($data, $strict);
         return $object;
     }
@@ -35,7 +35,7 @@ class Object implements IObject{
      * @return Object
      */
     public static function factoryArray(array $data, $strict = true){
-        $object = new Object();
+        $object = new BaseObject();
         $object->loadArray($data, $strict);
         return $object;
     }

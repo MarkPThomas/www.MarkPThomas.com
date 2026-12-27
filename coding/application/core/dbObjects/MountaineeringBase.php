@@ -14,7 +14,7 @@ use markpthomas\library as Lib;
  * Base class that most of the mountaineering database objects inherit from.
  * @package markpthomas\mountaineering\dbObjects
  */
-abstract class MountaineeringBase extends Lib\Object {
+abstract class MountaineeringBase extends Lib\BaseObject {
 // ========== Properties ===========
     protected $id;
     /**

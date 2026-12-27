@@ -3,7 +3,7 @@
 namespace markpthomas\mountaineering;
 
 /**
- * Configuration for DEVELOPMENT environment
+ * Configuration TEMPLATE - copy to config.development.php (gitignored) and fill in
  * To create another configuration set just copy this file to config.production.php etc. You get the idea :)
  */
 
@@ -51,13 +51,25 @@ return array(
      */
     'PATH_AVATARS' => realpath(dirname(__FILE__).'/../../') . '/public/avatars/',
     'PATH_AVATARS_PUBLIC' => 'avatars/',
-    
+
+    /**
+     * Path to data stored by web crawlers.
+     */
+    'PATH_CRAWLER_DATA' => realpath(dirname(__FILE__).'/../../') . '/public/crawler/',
+
     /**
      * Configuration for: Default controller and action
      */
     'DEFAULT_CONTROLLER' => 'home',
     'DEFAULT_ACTION' => 'index',
-    
+
+    // ===================== Header Defaults =====================
+    'HEADER_DEFAULT_TITLE' => 'CHANGE_ME_HEADER_DEFAULT_TITLE',
+    'HEADER_DEFAULT_SUBJECT' => 'CHANGE_ME_HEADER_DEFAULT_SUBJECT',
+    'HEADER_DEFAULT_KEYWORDS' => 'CHANGE_ME_HEADER_DEFAULT_KEYWORDS',
+    'HEADER_DEFAULT_DESCRIPTION' => 'CHANGE_ME_HEADER_DEFAULT_DESCRIPTION',
+    'HEADER_DEFAULT_IMAGE' => 'CHANGE_ME_HEADER_DEFAULT_IMAGE',
+
     // ===================== Database ===================== 
     /**
      * Configuration for: Database (Default)
@@ -71,22 +83,22 @@ return array(
     /**
      * The mysql hostname, usually localhost or 127.0.0.1.
      */
-    'DB_HOST' => 'localhost',
+    'DB_HOST' => 'CHANGE_ME_DB_HOST',
 
     /**
      * The database name.
      */
-    'DB_NAME' => 'markptho_outdoors',
+    'DB_NAME' => 'CHANGE_ME_DB_NAME',
 
     /**
      * The username.
      */
-    'DB_USER' => 'root',
+    'DB_USER' => 'CHANGE_ME_DB_USER',
 
     /**
      * The password.
      */
-    'DB_PASS' => '',
+    'DB_PASS' => 'CHANGE_ME_DB_PASS',
 
     /**
      * The mysql port, 3306 by default (?), find out via phpinfo() and look for mysqli.default_port.
@@ -103,25 +115,25 @@ return array(
      * Configuration for: Database (Photos), using Piwigo service
      */
     'DB_PIWIGO_TYPE' => 'mysql',
-    'DB_PIWIGO_HOST' => 'localhost',
-    'DB_PIWIGO_NAME' => 'markptho_photos',
-    'DB_PIWIGO_USER' => 'root',
-    'DB_PIWIGO_PASS' => '',
+    'DB_PIWIGO_HOST' => 'CHANGE_ME_DB_PIWIGO_HOST',
+    'DB_PIWIGO_NAME' => 'CHANGE_ME_DB_PIWIGO_NAME',
+    'DB_PIWIGO_USER' => 'CHANGE_ME_DB_PIWIGO_USER',
+    'DB_PIWIGO_PASS' => 'CHANGE_ME_DB_PIWIGO_PASS',
     'DB_PIWIGO_PORT' => '3306',
     'DB_PIWIGO_CHARSET' => 'utf8',
 
-    'DB_PIWIGO_ADMIN_USERNAME' => 'MarkPThomas',
-    'DB_PIWIGO_ADMIN_PASSWORD' => 'ecb2rjtUC9955',
+    'DB_PIWIGO_ADMIN_USERNAME' => 'CHANGE_ME_DB_PIWIGO_ADMIN_USERNAME',
+    'DB_PIWIGO_ADMIN_PASSWORD' => 'CHANGE_ME_DB_PIWIGO_ADMIN_PASSWORD',
 
     // ===================== Database - CMS Demo =====================
     /**
      * Configuration for: Database for CMS demo from Udemy course
      */
     'DB_CMS_TYPE' => 'mysql',
-    'DB_CMS_HOST' => 'localhost',
-    'DB_CMS_NAME' => 'markptho_cms',
-    'DB_CMS_USER' => 'root',
-    'DB_CMS_PASS' => '',
+    'DB_CMS_HOST' => 'CHANGE_ME_DB_CMS_HOST',
+    'DB_CMS_NAME' => 'CHANGE_ME_DB_CMS_NAME',
+    'DB_CMS_USER' => 'CHANGE_ME_DB_CMS_USER',
+    'DB_CMS_PASS' => 'CHANGE_ME_DB_CMS_PASS',
     'DB_CMS_PORT' => '3306',
     'DB_CMS_CHARSET' => 'utf8',
 
@@ -203,20 +215,20 @@ return array(
      * ENCRYPTION_KEY, HMAC_SALT: Currently used to encrypt and decrypt publicly visible values, like the user id in
      * the cookie. Change these values for increased security, but don't touch if you have no idea what this means.
      */
-    'ENCRYPTION_KEY' => '6#x0gÊìf^25cL1f$08&',
-    'HMAC_SALT' => '8qk9c^4L6d#15tM8z7n0%',
+    'ENCRYPTION_KEY' => 'CHANGE_ME_ENCRYPTION_KEY',
+    'HMAC_SALT' => 'CHANGE_ME_HMAC_SALT',
     
     
     // ===================== Email =====================
     /**
      *  Email address to send contact page emails to.
      */
-    'EMAIL_WEBMASTER' => 'markums@gmail.com',
+    'EMAIL_WEBMASTER' => 'CHANGE_ME_EMAIL_WEBMASTER',
 
     /**
      *  Domain Name to associate with the subject of emails sent from the contact page.
      */
-    'DOMAIN_NAME' => 'MPT-GIS',
+    'DOMAIN_NAME' => 'CHANGE_ME_DOMAIN_NAME',
 
     /**
      * Configuration for: Email server credentials
@@ -243,15 +255,15 @@ return array(
     // Sign in w/ Google Account
     // For GMail, see: https://www.lifewire.com/what-are-the-gmail-smtp-settings-1170854
 
-    'EMAIL_SMTP_HOST' => 'smtp.mailtrap.io',
+    'EMAIL_SMTP_HOST' => 'CHANGE_ME_EMAIL_SMTP_HOST',
 
     /**
      * Leave this true unless your SMTP service does not need authentication.
      */
     'EMAIL_SMTP_AUTH' => true,
 
-    'EMAIL_SMTP_USERNAME' => '838cdb44f22511',
-    'EMAIL_SMTP_PASSWORD' => '7d827d4c4f511c',
+    'EMAIL_SMTP_USERNAME' => 'CHANGE_ME_EMAIL_SMTP_USERNAME',
+    'EMAIL_SMTP_PASSWORD' => 'CHANGE_ME_EMAIL_SMTP_PASSWORD',
     'EMAIL_SMTP_PORT' => 2525,
     'EMAIL_SMTP_ENCRYPTION' => 'tls',       // 'tls', 'ssl' // Enable TLS encryption, `ssl` also accepted. See: https://luxsci.com/blog/ssl-versus-tls-whats-the-difference.html
 
@@ -259,15 +271,15 @@ return array(
      * Configuration for: Email content data
      */
     'EMAIL_PASSWORD_RESET_URL' => 'login/verifypasswordreset',
-    'EMAIL_PASSWORD_RESET_FROM_EMAIL' => 'no-reply@MarkPThomasGIS.com',
-    'EMAIL_PASSWORD_RESET_FROM_NAME' => 'Mark P Thomas - GIS',
-    'EMAIL_PASSWORD_RESET_SUBJECT' => 'Password reset for markpthomas.com/maps-gis',
+    'EMAIL_PASSWORD_RESET_FROM_EMAIL' => 'CHANGE_ME_EMAIL_PASSWORD_RESET_FROM_EMAIL',
+    'EMAIL_PASSWORD_RESET_FROM_NAME' => 'Mark P Thomas - Mountaineering',
+    'EMAIL_PASSWORD_RESET_SUBJECT' => 'Password reset for markpthomas.com/mountaineering',
     'EMAIL_PASSWORD_RESET_CONTENT' => 'Please visit this link to reset your password: ',
 
     'EMAIL_VERIFICATION_URL' => 'register/verify',
-    'EMAIL_VERIFICATION_FROM_EMAIL' => 'no-reply@MarkPThomasGIS.com',
-    'EMAIL_VERIFICATION_FROM_NAME' => 'Mark P Thomas - GIS',
-    'EMAIL_VERIFICATION_SUBJECT' => 'Account activation for markpthomas.com/maps-gis',
+    'EMAIL_VERIFICATION_FROM_EMAIL' => 'CHANGE_ME_EMAIL_VERIFICATION_FROM_EMAIL',
+    'EMAIL_VERIFICATION_FROM_NAME' => 'Mark P Thomas - Mountaineering',
+    'EMAIL_VERIFICATION_SUBJECT' => 'Account activation for markpthomas.com/mountaineering',
     'EMAIL_VERIFICATION_CONTENT' => 'Please visit this link to activate your account: ',
 
     // ===================== Push Notifications =====================
@@ -280,16 +292,16 @@ return array(
     'PUSHER_CHANNEL_EVENT' => 'new_user',
 
     // ===================== reCAPTCHA =====================
-    'GOOGLE_RECAPTCHA' => '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI',
-    'GOOGLE_RECAPTCHA_SECRET' => '6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe',
+    'GOOGLE_RECAPTCHA' => 'CHANGE_ME_GOOGLE_RECAPTCHA',
+    'GOOGLE_RECAPTCHA_SECRET' => 'CHANGE_ME_GOOGLE_RECAPTCHA_SECRET',
 
     // ===================== API YouTube =====================
     // Overall id: fluent-horizon-107804
 
     // Define API tokens for various YouTube APIs
-    'BROWSER' => 'AIzaSyDDxdkwreCQ6OfeydUiU9HgZywjnObiG5I',
-    'SERVER' => 'AIzaSyDrPyUs5EYmTrFrbXoyCrp8NmeIDRZp294',
+    'BROWSER' => 'CHANGE_ME_BROWSER',
+    'SERVER' => 'CHANGE_ME_SERVER',
 
     // ===================== API GoogleMaps =====================
-    'Key' => 'AIzaSyBpdq2kXA7Hl7fQumZXRR6YrFC_CF0-LC4',
+    'Key' => 'CHANGE_ME_KEY',
 );

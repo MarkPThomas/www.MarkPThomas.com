@@ -1,7 +1,7 @@
 <?php
 
 namespace markpthomas\mountaineering;
-use PHPMailer;
+use PHPMailer\PHPMailer\PHPMailer;
 
 /**
  * Class Mail

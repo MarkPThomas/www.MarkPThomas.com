@@ -6,10 +6,10 @@
  * Time: 9:42 PM
  */
 
-namespace markpthomas\main;
+namespace markpthomas\gis;
 
 
-class Object implements IObject{
+class BaseObject implements IObject{
 
     protected function loadClass(IObject $query){
         foreach ($query as $key => $value){
@@ -19,7 +19,7 @@ class Object implements IObject{
 
 
     public static function FactoryStd(\stdClass $data){
-        $object = new Object();
+        $object = new BaseObject();
         $object->loadStdClass($data);
         return $object;
     }
@@ -33,7 +33,7 @@ class Object implements IObject{
 
 
     public static function FactoryArray(array $data){
-        $object = new Object();
+        $object = new BaseObject();
         $object->loadArray($data);
         return $object;
     }
